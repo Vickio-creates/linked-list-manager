@@ -121,4 +121,3 @@ This project helped reinforce:
 * Structuring code using OOP principles
 * Building interactive command-line applications
 
-GUI application
